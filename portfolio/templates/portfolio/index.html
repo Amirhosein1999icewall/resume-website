@@ -13,7 +13,7 @@
 		<link href="ttps://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900&amp;subset=devanagari,latin-ext" rel="stylesheet">
         
         <!-- title of site -->
-        <title>Browny</title>
+        <title>Amirhossein</title>
 
         <!-- For favicon png -->
 		<link rel="shortcut icon" type="image/icon" href="{% static 'assets/logo/favicon.png' %}"/>
@@ -71,7 +71,7 @@
 			                <button type="button" class="navbar-toggle" data-toggle="collapse" data-target="#navbar-menu">
 			                    <i class="fa fa-bars"></i>
 			                </button>
-			                <a class="navbar-brand" href="index.html">Amirhosein Ahmadi</a>
+			                <a class="navbar-brand" href="index.html">{{ name }}</a>
 			            </div><!--/.navbar-header-->
 			            <!-- End Header Navigation -->
 
@@ -104,7 +104,7 @@
 				<div class="row">
 					<div class="col-md-12 text-center">
 						<div class="header-text">
-							<h2>Hi <span>,</span> I am <br> Amirhosein <br> Ahmadi <span>.</span>   </h2>
+							<h2>Hi <span>,</span> I am <br> {{ name }}  <span>.</span>   </h2>
 							<p>ui/ux designer and web developer</p>
 							<a href="{% static 'assets/download/browney.txt' %}" download>download resume</a>
 						</div><!--/.header-text-->
@@ -138,13 +138,13 @@
 									<div class="col-sm-4">
 										<div class="single-about-add-info">
 											<h3 style="margin-left:-30px;">phone</h3>
-											<p style="margin-left:-70px;">+98-9046162364</p>
+											<p style="margin-left:-70px;">{{ phone }}</p>
 										</div>
 									</div>
 									<div class="col-sm-4">
 										<div class="single-about-add-info">
 											<h3 style="margin-left:-10px;">email</h3>
-											<p style="margin-left:-120px;">amirhoseinahmadi1999aacc@gmail.com</p>
+											<p style="margin-left:-120px;">{{ email }}</p>
 										</div>
 									</div>
 									<div class="col-sm-4">
@@ -162,12 +162,12 @@
 								<div class="about-list-icon">
 									<ul>
 										<li>
-											<a href="https://github.com/Amirhosein1999icewall" target="_blank">
+											<a href="{{ github }}" target="_blank">
 											    <i class="fa fa-github"></i>
 											</a>
 										</li><!-- / li -->	
 										<li>
-											<a href="https://www.linkedin.com/in/amirhosein-ahmadi-741552420/" target="_blank">
+											<a href="{{ linkedin }}" target="_blank">
 												<i  class="fa fa-linkedin" aria-hidden="true"></i>
 											</a>
 										</li><!-- / li -->
@@ -213,7 +213,7 @@
 										<h4 class="title">
 											Islamic Azad University
 										</h4>
-										<h5>Tehran,Iran</h5>
+										<h5>{{ location }}</h5>
 
 										<p class="description">
 											
@@ -237,7 +237,7 @@
 										<h4 class="title">
 											Islamic Azad University
 										</h4>
-										<h5>Tehran,Iran</h5>
+										<h5>{{ location }}</h5>
 										<p class="description">
 											
 										</p>
@@ -261,9 +261,9 @@
 										<h4 class="title">
 											Maktab Khooneh
 										</h4>
-										<h5>Online, Iran</h5>
+										<h5>{{ location }}</h5>
 										<p class="description">
-											
+											Online
 										</p>
 									</div><!--/.timeline-content-->
 								</div><!--/.timeline-->
@@ -388,178 +388,391 @@
 		<!--skills end -->
 
 		<!--experience start -->
+				
 		<section id="experience" class="experience">
 			<div class="section-heading text-center">
 				<h2>experience</h2>
 			</div>
 			<div class="container">
 				<div class="experience-content">
-						<div class="main-timeline">
-							<ul>
-								<li>
-									<div class="single-timeline-box fix">
-										<div class="row">
-											<div class="col-md-5">
-												<div class="experience-time text-right">
-													<h2>2018 - Present</h2>
-													<h3>creative director</h3>
-												</div><!--/.experience-time-->
-											</div><!--/.col-->
-											<div class="col-md-offset-1 col-md-5">
-												<div class="timeline">
-													<div class="timeline-content">
-														<h4 class="title">
-															<span><i class="fa fa-circle" aria-hidden="true"></i></span>
-															hoplony tech limited
-														</h4>
-														<h5>newyork, USA</h5>
-														<p class="description">
-															Duis aute irure dolor in reprehenderit in vol patate velit esse cillum dolore eu fugiat nulla pari. Excepteur sint occana inna tecat cupidatat non proident. 
-														</p>
-													</div><!--/.timeline-content-->
-												</div><!--/.timeline-->
-											</div><!--/.col-->
-										</div>
-									</div><!--/.single-timeline-box-->
-								</li>
+					<div class="main-timeline">
+						<ul>
 
-								<li>
-									<div class="single-timeline-box fix">
-										<div class="row">
-											<div class="col-md-offset-1 col-md-5 experience-time-responsive">
-												<div class="experience-time">
-													<h2>
+							<li>
+								<div class="single-timeline-box fix">
+									<div class="row">
+										<div class="col-md-5">
+											<div class="experience-time text-right">
+												<h2>2025 - Present</h2>
+												<h3>Shipping & Logistics Specialist</h3>
+											</div><!--/.experience-time-->
+										</div><!--/.col-->
+										<div class="col-md-offset-1 col-md-5">
+											<div class="timeline">
+												<div class="timeline-content">
+													<h4 class="title">
 														<span><i class="fa fa-circle" aria-hidden="true"></i></span>
-														2016 - 2018
-													</h2>
-													<h3>associate design director</h3>
-												</div><!--/.experience-time-->
-											</div><!--/.col-->
-											<div class="col-md-5">
-												<div class="timeline">
-													<div class="timeline-content text-right">
-														<h4 class="title">
-															hoplony tech limited
-														</h4>
-														<h5>newyork, USA</h5>
-														<p class="description">
-															Duis aute irure dolor in reprehenderit in vol patate velit esse cillum dolore eu fugiat nulla pari. Excepteur sint occana inna tecat cupidatat non proident. 
-														</p>
-													</div><!--/.timeline-content-->
-												</div><!--/.timeline-->
-											</div><!--/.col-->
-											<div class="col-md-offset-1 col-md-5 experience-time-main">
-												<div class="experience-time">
-													<h2>
+														Freight Forwarding Company
+													</h4>
+													<h5>Tehran, Iran</h5>
+													<p class="description">
+														Managing international shipping operations, freight forwarding,
+														documentation, customer communication, pricing, and logistics services.
+													</p>
+												</div><!--/.timeline-content-->
+											</div><!--/.timeline-->
+										</div><!--/.col-->
+									</div>
+								</div><!--/.single-timeline-box-->
+							</li>
+
+							<li>
+								<div class="single-timeline-box fix">
+									<div class="row">
+										<div class="col-md-offset-1 col-md-5 experience-time-responsive">
+											<div class="experience-time">
+												<h2>
+													<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+													2024 - Present
+												</h2>
+												<h3>Django Web Developer</h3>
+											</div><!--/.experience-time-->
+										</div><!--/.col-->
+										<div class="col-md-5">
+											<div class="timeline">
+												<div class="timeline-content text-right">
+													<h4 class="title">
+														Personal Projects
+													</h4>
+													<h5>Tehran, Iran</h5>
+													<p class="description">
+														Developing responsive websites using Django, HTML, CSS,
+														Bootstrap, Static Files, Media, Git, and GitHub.
+													</p>
+												</div><!--/.timeline-content-->
+											</div><!--/.timeline-->
+										</div><!--/.col-->
+										<div class="col-md-offset-1 col-md-5 experience-time-main">
+											<div class="experience-time">
+												<h2>
+													<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+													2024 - Present
+												</h2>
+												<h3>Django Web Developer</h3>
+											</div><!--/.experience-time-->
+										</div><!--/.col-->
+									</div>
+								</div><!--/.single-timeline-box-->
+							</li>
+
+							<li>
+								<div class="single-timeline-box fix">
+									<div class="row">
+										<div class="col-md-5">
+											<div class="experience-time text-right">
+												<h2>2022 - 2024</h2>
+												<h3>Python & SQL Server Developer</h3>
+											</div><!--/.experience-time-->
+										</div><!--/.col-->
+										<div class="col-md-offset-1 col-md-5">
+											<div class="timeline">
+												<div class="timeline-content">
+													<h4 class="title">
 														<span><i class="fa fa-circle" aria-hidden="true"></i></span>
-														2016 - 2018
-													</h2>
-													<h3>associate design director</h3>
-												</div><!--/.experience-time-->
-											</div><!--/.col-->
-										</div>
-									</div><!--/.single-timeline-box-->
-								</li>
+														Self Learning
+													</h4>
+													<h5>Tehran, Iran</h5>
+													<p class="description">
+														Learned Python programming, SQL Server, Git, and software
+														development through practical projects and continuous learning.
+													</p>
+												</div><!--/.timeline-content-->
+											</div><!--/.timeline-->
+										</div><!--/.col-->
+									</div>
+								</div><!--/.single-timeline-box-->
+							</li>
 
-								<li>
-									<div class="single-timeline-box fix">
-										<div class="row">
-											<div class="col-md-5">
-												<div class="experience-time text-right">
-													<h2>2013 - 2016</h2>
-													<h3>senior UI/UX designer</h3>
-												</div><!--/.experience-time-->
-											</div><!--/.col-->
-											<div class="col-md-offset-1 col-md-5">
-												<div class="timeline">
-													<div class="timeline-content">
-														<h4 class="title">
-															<span><i class="fa fa-circle" aria-hidden="true"></i></span>
-															hoplony tech limited
-														</h4>
-														<h5>newyork, USA</h5>
-														<p class="description">
-															Duis aute irure dolor in reprehenderit in vol patate velit esse cillum dolore eu fugiat nulla pari. Excepteur sint occana inna tecat cupidatat non proident. 
-														</p>
-													</div><!--/.timeline-content-->
-												</div><!--/.timeline-->
-											</div><!--/.col-->
-										</div>
-									</div><!--/.single-timeline-box-->
-								</li>
+							<li>
+								<div class="single-timeline-box fix">
+									<div class="row">
+										<div class="col-md-offset-1 col-md-5 experience-time-responsive">
+											<div class="experience-time">
+												<h2>
+													<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+													2020 - 2022
+												</h2>
+												<h3>Theater & Dramatic Arts</h3>
+											</div><!--/.experience-time-->
+										</div><!--/.col-->
+										<div class="col-md-5">
+											<div class="timeline">
+												<div class="timeline-content text-right">
+													<h4 class="title">
+														Independent Learning
+													</h4>
+													<h5>Tehran, Iran</h5>
+													<p class="description">
+														Studied acting, directing, and dramatic literature while
+														improving creativity, communication, teamwork, and presentation skills.
+													</p>
+												</div><!--/.timeline-content-->
+											</div><!--/.timeline-->
+										</div><!--/.col-->
+										<div class="col-md-offset-1 col-md-5 experience-time-main">
+											<div class="experience-time">
+												<h2>
+													<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+													2020 - 2022
+												</h2>
+												<h3>Theater & Dramatic Arts</h3>
+											</div><!--/.experience-time-->
+										</div><!--/.col-->
+									</div>
+								</div><!--/.single-timeline-box-->
+							</li>
 
-								<li>
-									<div class="single-timeline-box fix">
-										<div class="row">
-											<div class="col-md-offset-1 col-md-5 experience-time-responsive">
-												<div class="experience-time">
-													<h2>
+							<li>
+								<div class="single-timeline-box fix">
+									<div class="row">
+										<div class="col-md-5">
+											<div class="experience-time text-right">
+												<h2>2017 - 2020</h2>
+												<h3>Civil Engineering Student</h3>
+											</div><!--/.experience-time-->
+										</div><!--/.col-->
+										<div class="col-md-offset-1 col-md-5">
+											<div class="timeline">
+												<div class="timeline-content">
+													<h4 class="title">
 														<span><i class="fa fa-circle" aria-hidden="true"></i></span>
-														2012 - 2013
-													</h2>
-													<h3>UI/UX designer</h3>
-												</div><!--/.experience-time-->
-											</div><!--/.col-->
-											<div class="col-md-5">
-												<div class="timeline">
-													<div class="timeline-content text-right">
-														<h4 class="title">
-															hoplony tech limited
-														</h4>
-														<h5>newyork, USA</h5>
-														<p class="description">
-															Duis aute irure dolor in reprehenderit in vol patate velit esse cillum dolore eu fugiat nulla pari. Excepteur sint occana inna tecat cupidatat non proident. 
-														</p>
-													</div><!--/.timeline-content-->
-												</div><!--/.timeline-->
-											</div><!--/.col-->
-											<div class="col-md-offset-1 col-md-5 experience-time-main">
-												<div class="experience-time">
-													<h2>
-														<span><i class="fa fa-circle" aria-hidden="true"></i></span>
-														2012 - 2013
-													</h2>
-													<h3>UI/UX designer</h3>
-												</div><!--/.experience-time-->
-											</div><!--/.col-->
-										</div>
-									</div><!--/.single-timeline-box-->
-								</li>
+														Islamic Azad University
+													</h4>
+													<h5>Tehran, Iran</h5>
+													<p class="description">
+														Studied Civil Engineering while developing analytical thinking,
+														problem-solving, and teamwork skills through academic projects.
+													</p>
+												</div><!--/.timeline-content-->
+											</div><!--/.timeline-->
+										</div><!--/.col-->
+									</div>
+								</div><!--/.single-timeline-box-->
+							</li>
 
-								<li>
-									<div class="single-timeline-box fix">
-										<div class="row">
-											<div class="col-md-5">
-												<div class="experience-time text-right">
-													<h2>2010 - 2012</h2>
-													<h3>frontend developer</h3>
-												</div><!--/.experience-time-->
-											</div><!--/.col-->
-											<div class="col-md-offset-1 col-md-5">
-												<div class="timeline">
-													<div class="timeline-content">
-														<h4 class="title">
-															<span><i class="fa fa-circle" aria-hidden="true"></i></span>
-															hoplony tech limited
-														</h4>
-														<h5>newyork, USA</h5>
-														<p class="description">
-															Duis aute irure dolor in reprehenderit in vol patate velit esse cillum dolore eu fugiat nulla pari. Excepteur sint occana inna tecat cupidatat non proident. 
-														</p>
-													</div><!--/.timeline-content-->
-												</div><!--/.timeline-->
-											</div><!--/.col-->
-										</div>
-									</div><!--/.single-timeline-box-->
-								</li>
-
-							</ul>
-						</div><!--.main-timeline-->
-					</div><!--.experience-content-->
+						</ul>
+					</div><!--.main-timeline-->
+				</div><!--.experience-content-->
 			</div>
 
-		</section><!--/.experience-->
+		</section>
 		<!--experience end -->
+
+		<section id="experience" class="experience">
+			<div class="section-heading text-center">
+				<h2>Professional Journey</h2>
+			</div>
+			<div class="container">
+				<div class="experience-content">
+					<div class="main-timeline">
+						<ul>
+
+							<!-- 1 -->
+							<li>
+								<div class="single-timeline-box fix">
+									<div class="row">
+										<div class="col-md-5">
+											<div class="experience-time text-right">
+												<h2>2017 - 2020</h2>
+												<h3>Civil Engineering Student</h3>
+											</div>
+										</div>
+
+										<div class="col-md-offset-1 col-md-5">
+											<div class="timeline">
+												<div class="timeline-content">
+													<h4 class="title">
+														<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+														Islamic Azad University
+													</h4>
+													<h5>Tehran, Iran</h5>
+													<p class="description">
+														Studied Civil Engineering and developed analytical thinking,
+														problem-solving skills, and teamwork through academic projects.
+													</p>
+												</div>
+											</div>
+										</div>
+
+									</div>
+								</div>
+							</li>
+
+							<!-- 2 -->
+							<li>
+
+								<div class="single-timeline-box fix">
+									<div class="row">
+
+										<div class="col-md-offset-1 col-md-5 experience-time-responsive">
+											<div class="experience-time">
+												<h2>
+													<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+													2020 - 2022
+												</h2>
+												<h3>Theater & Dramatic Arts</h3>
+											</div>
+										</div>
+
+										<div class="col-md-5">
+											<div class="timeline">
+												<div class="timeline-content text-right">
+													<h4 class="title">
+														Independent Learning
+													</h4>
+													<h5>Tehran, Iran</h5>
+													<p class="description">
+														Studied acting, directing, and dramatic literature while improving
+														creativity, communication, confidence, and presentation skills.
+													</p>
+												</div>
+											</div>
+										</div>
+
+										<div class="col-md-offset-1 col-md-5 experience-time-main">
+											<div class="experience-time">
+												<h2>
+													<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+													2020 - 2022
+												</h2>
+												<h3>Theater & Dramatic Arts</h3>
+											</div>
+										</div>
+
+									</div>
+								</div>
+
+							</li>
+
+							<!-- 3 -->
+							<li>
+								<div class="single-timeline-box fix">
+									<div class="row">
+
+										<div class="col-md-5">
+											<div class="experience-time text-right">
+												<h2>2022 - 2024</h2>
+												<h3>Python & SQL Server</h3>
+											</div>
+										</div>
+
+										<div class="col-md-offset-1 col-md-5">
+											<div class="timeline">
+												<div class="timeline-content">
+													<h4 class="title">
+														Self-Learning & Personal Projects
+													</h4>
+													<h5>Tehran, Iran</h5>
+													<p class="description">
+														Learned Python programming, SQL Server, Git, and software
+														development by building practical programming projects.
+													</p>
+												</div>
+											</div>
+										</div>
+
+									</div>
+								</div>
+							</li>
+
+							<!-- 4 -->
+							<li>
+
+								<div class="single-timeline-box fix">
+									<div class="row">
+
+										<div class="col-md-offset-1 col-md-5 experience-time-responsive">
+											<div class="experience-time">
+												<h2>
+													<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+													2024 - Present
+												</h2>
+												<h3>Django Web Development</h3>
+											</div>
+										</div>
+
+										<div class="col-md-5">
+											<div class="timeline">
+												<div class="timeline-content text-right">
+													<h4 class="title">
+														Portfolio & Web Applications
+													</h4>
+													<h5>Tehran, Iran</h5>
+													<p class="description">
+														Developing responsive websites using Django, HTML, CSS,
+														JavaScript, Bootstrap, Static Files, Media, and GitHub.
+													</p>
+												</div>
+											</div>
+										</div>
+
+										<div class="col-md-offset-1 col-md-5 experience-time-main">
+											<div class="experience-time">
+												<h2>
+													<span><i class="fa fa-circle" aria-hidden="true"></i></span>
+													2024 - Present
+												</h2>
+												<h3>Django Web Development</h3>
+											</div>
+										</div>
+
+									</div>
+								</div>
+
+							</li>
+
+							<!-- 5 -->
+							<li>
+
+								<div class="single-timeline-box fix">
+									<div class="row">
+
+										<div class="col-md-5">
+											<div class="experience-time text-right">
+												<h2>2025 - Present</h2>
+												<h3>Shipping & Logistics</h3>
+											</div>
+										</div>
+
+										<div class="col-md-offset-1 col-md-5">
+											<div class="timeline">
+												<div class="timeline-content">
+													<h4 class="title">
+														Freight Forwarding
+													</h4>
+													<h5>Tehran, Iran</h5>
+													<p class="description">
+														Working in international shipping, freight forwarding,
+														documentation, pricing, customer relations, and logistics
+														operations while expanding digital marketing knowledge.
+													</p>
+												</div>
+											</div>
+										</div>
+
+									</div>
+								</div>
+
+							</li>
+
+						</ul>
+					</div>
+				</div>
+			</div>
+
+		</section>
+		<!--experience end -->
+		
 
 		<!--profiles start -->
 		<section id="profiles" class="profiles">
@@ -576,7 +789,7 @@
 							<div class="col-sm-6">
 								<div class="single-profile">
 									<div class="profile-txt">
-										<a href="https://github.com/Amirhosein1999icewall" target="_blank">
+										<a href="{{ github }}" target="_blank">
 											<i class="fa fa-github"></i>
 										</a>
 										<div class="profile-icon-name">GitHub</div>
@@ -584,7 +797,7 @@
 
 									<div class="single-profile-overlay">
 										<div class="profile-txt">
-											<a href="https://github.com/Amirhosein1999icewall" target="_blank">
+											<a href="{{ github }}" target="_blank">
 												<i class="fa fa-github"></i>
 											</a>
 											<div class="profile-icon-name">GitHub</div>
@@ -597,7 +810,7 @@
 							<div class="col-sm-6">
 								<div class="single-profile profile-no-border">
 									<div class="profile-txt">
-										<a href="https://www.linkedin.com/in/amirhosein-ahmadi-741552420/" target="_blank">
+										<a href="{{ linkedin }}" target="_blank">
 											<i class="fa fa-linkedin"></i>
 										</a>
 										<div class="profile-icon-name">LinkedIn</div>
@@ -605,7 +818,7 @@
 
 									<div class="single-profile-overlay">
 										<div class="profile-txt">
-											<a href="https://www.linkedin.com/in/amirhosein-ahmadi-741552420/" target="_blank">
+											<a href="{{ linkedin }}" target="_blank">
 												<i class="fa fa-linkedin"></i>
 											</a>
 											<div class="profile-icon-name">LinkedIn</div>
@@ -637,7 +850,7 @@
 									<div class="item">
 										<img src="{% static 'assets/images/portfolio/p1.jpg' %}" alt="portfolio image"/>
 										<div class="isotope-overlay">
-											<a href="https://github.com/Amirhosein1999icewall" target="_blank">
+											<a href="{{ github }}" target="_blank">
 												web development(Django)
 											</a>
 										</div><!-- /.isotope-overlay -->
@@ -654,9 +867,9 @@
 
 								<div class="col-sm-4">
 									<div class="item">
-										<img src="{% static 'assets/images/portfolio/p3.jpg' %}" alt="portfolio image"/>
+										<img src="{% static 'assets/images/portfolio/p3.jfif' %}" alt="portfolio image"/>
 										<div class="isotope-overlay">
-											<a href="https://github.com/Amirhosein1999icewall" target="_blank">
+											<a href="{{ github }}" target="_blank">
 												Python Applications
 											</a>
 										</div><!-- /.isotope-overlay -->
@@ -665,7 +878,7 @@
 
 								<div class="col-sm-4">
 									<div class="item">
-										<img src="{% static 'assets/images/portfolio/p4.jpg' %}" alt="portfolio image"/>
+										<img src="{% static 'assets/images/portfolio/p4.jfif' %}" alt="portfolio image"/>
 										<div class="isotope-overlay">
 											<a href="#">
 												management dashboard app
@@ -673,9 +886,9 @@
 										</div><!-- /.isotope-overlay -->
 									</div><!-- /.item -->
 									<div class="item">
-										<img src="{% static 'assets/images/portfolio/p5.jpg' %}" alt="portfolio image"/>
+										<img src="{% static 'assets/images/portfolio/p5.jpeg' %}" alt="portfolio image"/>
 										<div class="isotope-overlay">
-											<a href="https://github.com/Amirhosein1999icewall" target="_blank">s
+											<a href="{{ github }}" target="_blank">
 												Future Projects
 											</a>
 										</div><!-- /.isotope-overlay -->
@@ -787,17 +1000,17 @@
 							<div class="single-contact-box">
 								<div class="contact-adress">
 									<div class="contact-add-head">
-										<h3>Amirhosein</h3>
+										<h3>{{ name }}</h3>
 										<p>web developoer</p>
 									</div>
 									<div class="contact-add-info">
 										<div class="single-contact-add-info">
 											<h3>phone</h3>
-											<p>+98-9046162364</p>
+											<p>{{ phone }}</p>
 										</div>
 										<div class="single-contact-add-info">
 											<h3>email</h3>
-											<p>amirhoseinahmadi1999aacc@gmail.com</p>
+											<p>{{ email }}</p>
 										</div>
 										<div class="single-contact-add-info">
 											<h3>resume-website</h3>
@@ -807,8 +1020,8 @@
 								</div><!--/.contact-adress-->
 								<div class="hm-foot-icon">
 									<ul>
-										<li><a href="https://github.com/Amirhosein1999icewall" target="_blank"><i class="fa fa-github"></i></a></li><!--/li-->
-										<li><a href="https://www.linkedin.com/in/amirhosein-ahmadi-741552420/" target="_blank"><i class="fa fa-linkedin"></i></a></li><!--/li-->
+										<li><a href="{{ github }}" target="_blank"><i class="fa fa-github"></i></a></li><!--/li-->
+										<li><a href="{{ linkedin }}" target="_blank"><i class="fa fa-linkedin"></i></a></li><!--/li-->
 										<li><a href="https://www.instagram.com/am1ro3ein/" target="_blank"><i class="fa fa-instagram"></i></a></li><!--/li-->
 										
 									</ul><!--/ul-->
@@ -827,7 +1040,7 @@
 			<div class="container">
 				<div class="hm-footer-copyright text-center">
 					<p>
-						&copy; copyright yourname. design and developed by <a href="https://www.themesine.com/">themesine</a>
+						&copy;  © 2026 Amirhossein Ahmadi. All Rights Reserved.. design and developed by <a href="https://www.themesine.com/">themesine</a>
 					</p><!--/p-->
 				</div><!--/.text-center-->
 			</div><!--/.container-->
